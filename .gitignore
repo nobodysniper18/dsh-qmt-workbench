@@ -2,3 +2,7 @@ node_modules/
 .DS_Store
 Thumbs.db
 *.log
+.screenshots/
+.github/awesome-submit/
+.npmrc
+备忘.md
