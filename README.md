@@ -6,6 +6,10 @@
 [![Version](https://img.shields.io/badge/version-1.0-success)]()
 [![License](https://img.shields.io/badge/license-MIT%20%2B%20Commercial-green)]()
 
+> ☕ **用心开发制作不易，请我喝杯咖啡：）**
+>
+> <img src="./docs/coffee-qr.png" width="240" alt="请我喝杯咖啡">
+
 ---
 
 ## ✨ 它能做什么
