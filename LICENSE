@@ -1,0 +1,72 @@
+MIT License
+
+Copyright (c) 2026 宁尚拙 (nobodysniper18)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## 商业使用附加条款（Commercial Use Addendum）
+
+尽管上面的 MIT 条款授予了使用、复制、修改、分发与销售的许可，但本附加条款对
+**商业用途**作出限制，两者需同时遵守。
+
+### 一、个人使用免费
+
+个人学习、研究、非商业性质的使用、修改免费，无需授权。再分发需取得作者书面授权。
+
+### 二、商业用途须事先授权
+
+将本软件或其衍生作品用于商业用途的，须**事先取得作者书面授权**。商业用途包括但不限于：
+
+- 付费销售本软件、衍生版本或基于本软件的定制版本；
+- 以 SaaS / 云服务 / 托管服务等形式对外提供本软件的功能；
+- 在企业环境中部署本软件用于生产经营；
+- 将本软件或其核心代码嵌入、集成进需要对外收费或用于经营性业务的产品；
+- 基于本软件二次开发后对外提供收费的插件、策略、咨询或定制开发服务。
+
+### 三、授权范围
+
+授权需以书面形式取得，授权范围（使用主体、用途、期限、可否再分发、可否转授权、
+源码是否交付）由作者在授权书中另行约定。未取得授权即用于商业用途的，作者保留
+追究法律责任的权利。
+
+### 四、联系方式
+
+商务授权、定制开发与其它合作，请联系作者：
+
+    QQ：798623
+    Email：798623@qq.com
+
+---
+
+## 第三方组件与版权声明
+
+本项目包含并改编自以下第三方开源项目，其版权声明与许可条款一并保留：
+
+- **dsh-encoding-guard** — https://github.com/qinghuidaqzp/dsh-encoding-guard
+  MIT License, Copyright (c) qinghuidaqzp.
+  改编范围：`lib/encoding.js`、`lib/mojibake.js`、`lib/patch.js`
+  （GBK 编码探测、iconv-lite 编解码、BOM/CRLF 处理、原子写入）。各文件头部保留原许可声明。
+
+- **iconv-lite** — https://github.com/ashtuchkin/iconv-lite
+  MIT License, Copyright (c) Andrey Sitnik.
+  作为 npm 运行时依赖安装，提供 GBK / GB18030 / Big5 / Shift_JIS 等编码的编解码能力。
+
+---

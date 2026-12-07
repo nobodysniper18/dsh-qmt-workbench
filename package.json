@@ -1,0 +1,43 @@
+{
+  "name": "dsh-qmt-workbench",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "QMT 策略工作台：在 DSH 左侧栏提供一个工作台入口，扫描指定策略目录、勾选可写文件、注入撰写规范。",
+  "dependencies": {
+    "iconv-lite": "^0.7.3"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "agents-template.md",
+    "docs/策略编写规范V1.3.md",
+    "docs/迅投知识库-md/*.md",
+    "lib/*.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  }
+}
