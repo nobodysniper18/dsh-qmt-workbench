@@ -6,10 +6,6 @@
 [![Version](https://img.shields.io/badge/version-1.0-success)]()
 [![License](https://img.shields.io/badge/license-MIT%20%2B%20Commercial-green)]()
 
-> ☕ **用心开发制作不易，请我喝杯咖啡：）**
->
-> <img src="./docs/coffee-qr.png" width="240" alt="请我喝杯咖啡">
-
 ---
 
 ## ✨ 它能做什么
@@ -57,25 +53,47 @@
 
 ## 📦 安装
 
-### 方式一：本地安装
+### 方式一：在对话中让大模型安装（推荐，最简单）
+
+直接在 DSH 对话中发给大模型：
+
+```
+帮我安装 dsh-qmt-workbench 插件
+```
+
+大模型会自动执行安装命令。
+
+或者把整个文件夹拖给 DSH，说"帮我安装这个插件"，DSH 也会自动执行安装命令。
+
+### 方式二：从 npm 安装
+
+```bash
+dsh plugin --profile desktop add dsh-qmt-workbench
+```
+
+### 方式三：从 GitHub 安装
+
+```bash
+dsh plugin --profile desktop add https://github.com/nobodysniper18/dsh-qmt-workbench
+```
+
+### 方式四：本地安装
 
 把 `dsh-qmt-workbench` 文件夹放到任意位置，然后：
 
 ```bash
-npx @deepseek-ai/dsh plugin --profile desktop add ./dsh-qmt-workbench
+dsh plugin --profile desktop add ./dsh-qmt-workbench
 ```
 
 重启 DSH，左侧栏出现菱形图标即安装成功。
 
-### 方式二：从 GitHub 安装
+---
 
-```bash
-npx @deepseek-ai/dsh plugin --profile desktop add https://github.com/nobodysniper18/dsh-qmt-workbench
-```
+## ☕ 请我喝杯咖啡
 
-### 方式三：让 DSH 自动安装
+用心开发制作不易，如果这个插件帮到了你，欢迎请我喝杯咖啡：）
 
-把整个文件夹拖给 DSH，说"帮我安装这个插件"，DSH 会自动执行安装命令。
+<img src="./docs/coffee-qr.png" width="240" alt="请我喝杯咖啡">
 
 ---
 

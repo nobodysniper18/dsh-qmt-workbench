@@ -1,9 +1,10 @@
 {
   "name": "dsh-qmt-workbench",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": false,
   "type": "module",
   "description": "QMT 策略工作台：在 DSH 左侧栏提供一个工作台入口，扫描指定策略目录、勾选可写文件、注入撰写规范。",
+  "keywords": ["dsh-plugin", "deepseek-harness", "qmt", "quant", "gbk", "strategy"],
   "repository": {
     "type": "git",
     "url": "https://github.com/nobodysniper18/dsh-qmt-workbench.git"
