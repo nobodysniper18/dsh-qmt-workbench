@@ -63,7 +63,6 @@
 
 大模型会自动执行安装命令。
 
-或者把整个文件夹拖给 DSH，说"帮我安装这个插件"，DSH 也会自动执行安装命令。
 
 ### 方式二：从 npm 安装
 
@@ -79,13 +78,13 @@ dsh plugin --profile desktop add https://github.com/nobodysniper18/dsh-qmt-workb
 
 ### 方式四：本地安装
 
-把 `dsh-qmt-workbench` 文件夹放到任意位置，然后：
-
-```bash
-dsh plugin --profile desktop add ./dsh-qmt-workbench
-```
+把整个文件夹拖给 DSH，说"帮我安装这个插件"，DSH 也会自动执行安装命令
 
 重启 DSH，左侧栏出现菱形图标即安装成功。
+
+### 方式五：从 DSH 插件市场安装
+
+在 DSH 插件市场（Discover 标签页），点击右上角的添加插件，输入 "dsh-qmt-workbench"，点击安装。
 
 ---
 
