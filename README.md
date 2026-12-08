@@ -6,9 +6,9 @@
 [![Version](https://img.shields.io/badge/version-1.0-success)]()
 [![License](https://img.shields.io/badge/license-MIT%20%2B%20Commercial-green)]()
 
-[![演示视频](./docs/软件界面截图/首页.png)](https://www.bilibili.com/video/BV18ZCFz1ECH/)
+### 🎬 点击下方图片观看演示视频
 
-> 🎬 点击上方图片观看演示视频
+[![演示视频](./docs/软件界面截图/首页.png)](https://www.bilibili.com/video/BV18ZCFz1ECH/)
 
 ---
 
